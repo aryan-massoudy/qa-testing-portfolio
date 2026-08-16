@@ -1,13 +1,28 @@
-# Software Quality Assurance Portfolio
+# Software QA Portfolio - Aryan Massoudy
 
-**Name:** Aryan Massoudy  
-**Rolle:** Junior Software Tester / QA Analyst  
+Junior Software Tester / QA Analyst based in Berlin, Germany. I bring a mix of hands-on software development training, an analytical background (B.Sc. in Economics), and real-world QA internship experience.
 
-##  Profil
-Als ausgebildeter Fachinformatiker für Anwendungsentwicklung mit einem akademischen Hintergrund in Wirtschaftswissenschaften verbinde ich starkes analytisches Denken mit tiefem technischen Verständnis. Mein Fokus liegt auf der manuellen Qualitätssicherung (Software Testing) und der strukturierten Dokumentation nach ISTQB-Standards. Da ich selbst Code lesen und schreiben kann, spreche ich die Sprache der Entwickler, was mir hilft, Defect Root Causes schneller einzugrenzen und aussagekräftige Bug Reports zu verfassen.
+---
 
-##  Tech Stack & Tools
-* **Test Management & Ticketing:** Jira, ISTQB Standards
-* **Code & Version Control:** Python, JavaScript, Git / GitHub
-* **Database Testing:** SQL (Data Validation & Backend Checks)
-* **System Environments:** Windows, Linux (DE-Layout), Web-Browsers (Chrome, Edge DevTools)
+## Tech Stack & Tools
+
+* **Testing & QA:** Software Testing, Test Design, Bug Tracking, Jira, ISTQB Concepts
+* **Automation & Scripting:** Python, JavaScript, Git / GitHub, VS Code
+* **Databases:** SQL, MariaDB, MSSQL (Backend Data Verification)
+* **Environments:** Windows, Debian Linux
+* **Languages:** German (B2), English (C1)
+
+---
+
+## Experience & Background
+
+### QA & Development Praktikant | QMETHODS Business & IT Consulting GmbH (Berlin)
+*July 2025 – March 2026*
+* Built and maintained automated unit and integration tests to improve system stability.
+* Maintained a Node.js pipeline for an automated software characteristics database, cutting manual QA overhead significantly.
+* Wrote clean technical documentation and handled systematic analysis of software version data.
+* **IHK Final Project:** *"Development of a quality inspection system for the Versio.io product lifecycle and vulnerability database content"* (Scored with a **gut / 83 points** on the practical project).
+
+### Education & Certification
+* **Fachinformatiker für Anwendungsentwicklung (IHK Certified):** Graduated June 2026 from IBB Berlin (Overall score: *befriedigend* / 78 points; Presentation & Interview: *gut* / 90 points).
+* **B.Sc. in Economics:** University of Kabul (Recognized via Central Office for Foreign Education (ZAB)).
